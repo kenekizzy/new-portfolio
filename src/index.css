@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent-color: #3E9B4F;
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #FCFCFC;
+    --text-primary: #202020;
+    --text-secondary: #646464;
+    --border-color: #D9D9D9;
+  }
+
+  .dark {
+    --bg-primary: #0A0A0A;
+    --bg-secondary: #1A1A1A;
+    --text-primary: #F0F0F0;
+    --text-secondary: #A0A0A0;
+    --border-color: #262626;
+  }
+
+  body {
+    @apply bg-primary text-primary;
+  }
+}
