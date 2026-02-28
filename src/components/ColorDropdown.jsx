@@ -17,7 +17,7 @@ const ColorDropdown = () => {
         aria-expanded="true"  
         aria-haspopup="true"
       >
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 font-Gabarito">
           <span
             className="w-2 h-2 rounded-full"
             style={{ backgroundColor: colors.find(c => c.name === accentColor)?.hex }}
@@ -42,7 +42,7 @@ const ColorDropdown = () => {
       {/* Dropdown Menu */}
       {isOpen && (
         <div
-          className="absolute right-0 z-20 w-48 mt-2 origin-top-right bg-primary border border-border-color divide-y divide-border-color rounded shadow-lg focus:outline-none"
+          className="absolute right-0 z-20 w-48 mt-2 origin-top-right bg-primary border border-border-color divide-y font-Gabarito divide-border-color rounded shadow-lg focus:outline-none"
           role="menu"
           aria-orientation="vertical"
           aria-labelledby="menu-button"
@@ -51,7 +51,7 @@ const ColorDropdown = () => {
             {colors.map((color) => (
               <button
                 key={color.name}
-                className="flex items-center w-full px-4 py-2 text-sm text-text-primary hover:bg-secondary transition-colors"
+                className="flex items-center w-full px-4 py-2 text-sm text-text-primary hover:bg-secondary transition-colors font-Gabarito"
                 role="menuitem"
                 onClick={() => {
                   setAccentColor(color.name);
