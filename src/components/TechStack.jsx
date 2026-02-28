@@ -17,7 +17,7 @@ import jiraIcon from '../assets/svg/jira.svg'
 import mailIcon from '../assets/svg/mailchimp.svg'
 
 const TechStack = () => {
-    const [isOpen, setIsOpen] = useState(true);
+    const [isOpen, setIsOpen] = useState(false);
 
     const tech = {
         Frontend: [
@@ -46,19 +46,19 @@ const TechStack = () => {
         <section className="bg-primary transition-colors">
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="w-full px-4 py-4 flex justify-between items-center bg-primary hover:bg-secondary transition-colors group"
+                className="w-full px-2 md:px-4 py-2 md:py-4 flex justify-between items-center bg-primary hover:bg-secondary transition-colors group"
             >
                 <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
+                    {/* <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
                         <img src={projectIcon} alt="" className="w-5 h-5 opacity-70 dark:invert" />
-                    </div>
-                    <h2 className="text-xl font-bold tracking-tight text-text-primary">TECHSTACK</h2>
+                    </div> */}
+                    <h2 className="text-xl font-bold tracking-tight font-Gabarito text-text-primary">TECHSTACK</h2>
                 </div>
                 <img src={chevronUp} alt="" className={`${!isOpen ? 'rotate-180' : ''} transition-transform duration-300 dark:invert opacity-50`} />
             </button>
 
             {/* Accordion Content */}
-            <div className={`transition-all duration-300 ease-in-out ${isOpen ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}>
+            <div className={`transition-all duration-300 ease-in-out ${isOpen ? 'max-h-[3000px] md:max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}>
                 <div className="bg-accent h-12 flex items-center overflow-hidden">
                     <div className="animate-slide flex whitespace-nowrap gap-16 text-white font-bold text-sm tracking-widest px-4">
                         {[...Array(10)].map((_, i) => (
@@ -70,8 +70,8 @@ const TechStack = () => {
                     </div>
                 </div>
 
-                <div className="p-6 md:p-8 space-y-12">
-                    <h2 className='text-xl text-center text-text-secondary max-w-4xl mx-auto leading-relaxed'>
+                <div className="py-4 md:py-8 px-0 md:px-8 space-y-12">
+                    <h2 className='text-xl text-left md:text-center text-text-secondary max-w-4xl md:mx-auto leading-relaxed font-Gabarito'>
                         As a Full-Stack Developer, I leverage a versatile array of skills and technologies to bring projects to life.
                         Here's a glimpse into my tech stack:
                     </h2>
@@ -79,7 +79,7 @@ const TechStack = () => {
                     <div className='grid gap-12'>
                         {Object.entries(tech).map(([category, items]) => (
                             <div key={category} className="space-y-6">
-                                <h3 className="text-text-primary font-bold text-2xl flex items-center gap-3">
+                                <h3 className="text-text-primary font-bold text-2xl flex items-center gap-3 font-Gabarito">
                                     <span className="w-1.5 h-6 bg-accent rounded-full"></span>
                                     {category}
                                 </h3>
@@ -89,7 +89,7 @@ const TechStack = () => {
                                             <div className='w-14 h-14 bg-primary rounded-xl flex items-center justify-center border border-border-color group-hover:border-accent/20 transition-colors shadow-sm'>
                                                 <img src={item.icon} alt={item.name} className="w-8 h-8 group-hover:scale-110 transition-transform" />
                                             </div>
-                                            <span className="text-lg font-bold text-text-primary group-hover:text-accent transition-colors">{item.name}</span>
+                                            <span className="text-lg font-bold text-text-primary group-hover:text-accent transition-colors font-Gabarito">{item.name}</span>
                                         </div>
                                     ))}
                                 </div>

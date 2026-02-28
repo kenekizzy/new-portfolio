@@ -6,7 +6,7 @@ import projectTwo from '../assets/image/project-2.png'
 import projectThree from '../assets/image/project-3.png'
 
 const Projects = () => {
-    const [isOpen, setIsOpen] = useState(true);
+    const [isOpen, setIsOpen] = useState(false);
     const [filter, setFilter] = useState('All');
 
     const categories = ['All', 'React', 'Node.js', 'Angular', 'Next js', 'C# and .Net', 'React Native', 'Databases'];
@@ -39,13 +39,13 @@ const Projects = () => {
         <section className="bg-primary transition-colors">
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="w-full px-4 py-4 flex justify-between items-center bg-primary hover:bg-secondary transition-colors group"
+                className="w-full px-2 md:px-4 py-2 md:py-4 flex justify-between items-center bg-primary hover:bg-secondary transition-colors group"
             >
                 <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
+                    {/* <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
                         <img src={projectIcon} alt="" className="w-5 h-5 opacity-70 dark:invert" />
-                    </div>
-                    <h2 className="text-xl font-bold tracking-tight text-text-primary">PROJECTS</h2>
+                    </div> */}
+                    <h2 className="text-xl font-bold tracking-tight text-text-primary font-Gabarito">PROJECTS</h2>
                 </div>
                 <img src={chevronUp} alt="" className={`${!isOpen ? 'rotate-180' : ''} transition-transform duration-300 dark:invert opacity-50`} />
             </button>
@@ -63,15 +63,15 @@ const Projects = () => {
                     </div>
                 </div>
 
-                <div className="p-6 md:p-8 space-y-12">
-                    <h2 className='text-xl text-center text-text-secondary max-w-4xl mx-auto leading-relaxed'>
+                <div className="py-4 md:py-8 px-0 md:px-8 space-y-12">
+                    <h2 className='text-xl text-left md:text-center text-text-secondary max-w-4xl md:mx-auto leading-relaxed font-Gabarito'>
                         In this section, I take you on a journey through a selection of my most impactful projects.
                         Each project represents not just a technical accomplishment, but a story of innovation, collaboration, and problem-solving.
                     </h2>
 
                     <div className='space-y-6'>
-                        <h2 className='font-bold text-2xl text-text-primary text-center'>Filter Projects by Category</h2>
-                        <div className='flex flex-wrap items-center justify-center gap-3 mt-4'>
+                        <h2 className='font-bold text-2xl text-text-primary text-center font-Gabarito'>Filter Projects by Category</h2>
+                        <div className='flex flex-wrap items-center gap-3 mt-4'>
                             {categories.map((cat) => (
                                 <button
                                     key={cat}
@@ -91,7 +91,7 @@ const Projects = () => {
                         {projects.map((project, idx) => (
                             <div
                                 key={idx}
-                                className={`flex flex-col ${project.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} gap-8 items-center bg-secondary p-8 rounded-3xl border border-border-color hover:border-accent/30 transition-all group`}
+                                className={`flex flex-col-reverse ${project.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} gap-8 items-center bg-secondary p-2 md:p-8 rounded-3xl border border-border-color hover:border-accent/30 transition-all group`}
                             >
                                 <div className='w-full md:w-1/2 overflow-hidden rounded-2xl bg-primary/50 p-4 border border-border-color'>
                                     <img
@@ -101,11 +101,11 @@ const Projects = () => {
                                     />
                                 </div>
                                 <div className='w-full md:w-1/2 flex flex-col gap-6 bg-primary p-8 rounded-2xl shadow-sm border border-border-color'>
-                                    <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors'>{project.title}</h3>
-                                    <p className='text-lg text-text-secondary leading-relaxed'>{project.description}</p>
+                                    <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors font-Gabarito'>{project.title}</h3>
+                                    <p className='text-lg text-text-secondary leading-relaxed font-Gabarito'>{project.description}</p>
                                     <div className='flex flex-wrap gap-2'>
                                         {project.tags.map(tag => (
-                                            <span key={tag} className='bg-secondary rounded-lg px-3 py-1 text-sm font-bold text-accent border border-accent/10'>
+                                            <span key={tag} className='bg-secondary font rounded-lg px-3 py-1 text-sm font-bold text-accent border border-accent/10'>
                                                 {tag}
                                             </span>
                                         ))}

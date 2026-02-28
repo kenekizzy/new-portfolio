@@ -6,9 +6,9 @@ const Header = () => {
   const { isDarkMode, toggleDarkMode } = useTheme();
 
   return (
-    <header className="flex justify-between items-center px-10 md:px-20 py-6 bg-primary text-text-primary transition-colors border-b border-border-color">
+    <header className="flex justify-between items-center px-5 md:px-20 py-2 md:py-6 bg-primary text-text-primary transition-colors border-b border-border-color">
       <div className="flex items-center">
-        <h1 className="text-xl font-bold tracking-tight">KIZITO</h1>
+        <h1 className="text-2xl md:text-xl font-bold tracking-tight">KIZITO</h1>
         <span className="rounded-full w-2 h-2 mt-2 ml-0.5 bg-accent"></span>
       </div>
       <div className="flex items-center gap-4 md:gap-8">

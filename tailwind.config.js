@@ -7,6 +7,14 @@ export default {
   darkMode: 'class',
   theme: {
     extend: {
+      fontFamily: {
+        Gabarito: ['Gabarito', 'serif'],
+        Urbanist: ['Urbanist', 'sans-serif'],
+        Fira: ['Fira Sans', 'sans-serif'],
+        Inter: ['Inter', 'sans-serif'],
+        Raleway: ['Raleway', 'sans-serif'],
+        Open: ['Open Sans', 'sans-serif'],
+      },
       colors: {
         accent: 'var(--accent-color)',
         primary: 'var(--bg-primary)',
