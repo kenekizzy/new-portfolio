@@ -7,14 +7,16 @@ import htmlIcon from '../assets/svg/html.svg'
 import jsIcon from '../assets/svg/javascript.svg'
 import bitBucketIcon from '../assets/svg/bitbucket.svg'
 import angularIcon from '../assets/svg/angular.svg'
-import rubyIcon from '../assets/svg/ruby.svg'
 import vueIcon from '../assets/svg/vue.svg'
 import nodeIcon from '../assets/svg/node.svg'
 import pythonIcon from '../assets/svg/python.svg'
 import phpIcon from '../assets/svg/php.svg'
 import slackIcon from '../assets/svg/slack.svg'
 import jiraIcon from '../assets/svg/jira.svg'
-import mailIcon from '../assets/svg/mailchimp.svg'
+import csharpIcon from '../assets/svg/c-sharp.svg'
+import nextIcon from '../assets/svg/next.svg'
+import nestjsIcon from '../assets/svg/nest-js-icon.svg'
+import azureIcon from '../assets/svg/azure-icon.svg'
 
 const TechStack = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -25,20 +27,22 @@ const TechStack = () => {
             { name: 'JavaScript', icon: jsIcon },
             { name: 'HTML5', icon: htmlIcon },
             { name: 'CSS3', icon: cssIcon },
-            { name: 'BitBucket', icon: bitBucketIcon }
+            { name: 'Vue.js', icon: vueIcon },
+            { name: 'Angular', icon: angularIcon },
+            { name: 'Next.js', icon: nextIcon }
         ],
         Backend: [
             { name: 'Node.js', icon: nodeIcon },
             { name: 'Python', icon: pythonIcon },
             { name: 'PHP', icon: phpIcon },
-            { name: 'Ruby', icon: rubyIcon },
-            { name: 'Vue.js', icon: vueIcon },
-            { name: 'Angular', icon: angularIcon }
+            { name: 'Nest.js', icon: nestjsIcon },
+            { name: 'C# and .Net', icon: csharpIcon },
         ],
         Productivity: [
+            { name: 'Azure', icon: azureIcon },
             { name: 'Slack', icon: slackIcon },
+            { name: 'BitBucket', icon: bitBucketIcon },
             { name: 'Jira', icon: jiraIcon },
-            { name: 'MailChimp', icon: mailIcon }
         ]
     };
 

@@ -1,18 +1,25 @@
 const Experience = () => {
   const experiences = [
     {
-      period: "July 2024 - Present",
+      period: "August 2022 - Present",
       duration: "",
-      company: "Quantum Innovations Ltd.",
-      position: "Full-stack Developer",
-      description: "I lead the development of cutting-edge web applications, taking charge of both front-end and back-end responsibilities."
+      company: "Suretree Systems Ltd.",
+      position: "Software Engineer",
+      description: "I started by bringing UI/UX designs to life using HTML, CSS, Angular, React, and Next.js — turning static mockups into responsive, interactive user experiences. From there, I collaborated with backend engineers to build scalable systems, including an ApiCallScheduler microservice using the .NET framework. As I grew, I took on maintaining and improving existing applications — adding new features and expanding system capabilities to support evolving needs. I also worked closely with a team of engineers to develop an AI-powered questioning system, which contributed to a 22.5% increase in site traffic. Along the way, I’ve contributed to a variety of internal projects, working across different languages and technologies, and continuously adapting to new challenges."
     },
     {
-      period: "May 2023 - July 2024",
-      duration: "6 Months",
-      company: "Innovate Tech Startup",
-      position: "Junior Web Developer",
-      description: "I lead the development of cutting-edge web applications, taking charge of both front-end and back-end responsibilities."
+      period: "May 2024 - July 2025",
+      duration: "1 year",
+      company: "Harmonics Technology  Ltd.",
+      position: "Frontend Developer",
+      description: "I played a key role in developing and scaling multiple applications that directly supported core business operations and long-term company goals. Collaborating closely with the Lead Backend Engineer, I helped design and implement geo-calculation logic that optimized performance and significantly improved system response times. I also took ownership of improving the development lifecycle by implementing CI/CD pipelines, reducing deployment time by 40% and enabling faster, more reliable releases across teams. A major highlight of my work was leading development efforts on a primary timesheet and project management platform — building and refining features that streamlined team workflows, improved project visibility, and supported day-to-day operational efficiency. Beyond individual contributions, I consistently worked across different systems and technologies, ensuring scalability, maintainability, and continuous improvement of the company’s internal tools and platforms."
+    },
+    {
+      period: "May 2021 - August 2022",
+      duration: "1 year and 3 months",
+      company: "AMG Energy Services Ltd.",
+      position: "Frontend Developer Intern",
+      description: "I collaborated with a team of backend engineers to develop a product backlog entry system using PHP, enabling structured storage and management of product data. Working alongside frontend engineers, I contributed to building the company’s website — helping translate design concepts into a functional, user-friendly interface. These experiences strengthened my ability to work across teams, understand different parts of the development cycle, and contribute effectively to delivering complete, production-ready solutions."
     }
   ];
 

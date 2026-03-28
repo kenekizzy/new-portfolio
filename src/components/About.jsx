@@ -43,10 +43,13 @@ const About = () => {
                         </div>
                         <div className="flex-1">
                             <p className="text-base md:text-xl font-normal text-text-secondary leading-relaxed font-Gabarito">
-                                Hello, I'm <span className="text-text-primary font-bold">Kene Kizito</span>, a passionate and experienced <span className="text-accent font-semibold underline decoration-accent/20">Full-Stack Developer</span> dedicated to crafting innovative and efficient digital solutions.
-                                <br /><br />
-                                With a background in both front-end and back-end technologies, I bring a <span className="italic font-medium text-text-primary">holistic approach</span> to software development.
-                                I've been fascinated by the dynamic landscape of web development and constant learning.
+                            Hello, I'm <span className="text-text-primary font-bold">Kene Kizito</span>, a <span className="text-accent font-semibold underline decoration-accent/20">Full-Stack Developer</span> who genuinely enjoys turning ideas into things people can use and rely on.
+                            <br /><br />
+                            My journey into tech started with curiosity — figuring out how things work, breaking them, and learning how to rebuild them better. Over time, that curiosity evolved into a deep passion for building complete digital experiences, from intuitive front-ends to solid, dependable back-end systems.
+                            <br /><br />
+                            I’ve worked across tools like React, Next.js, NestJS, and .NET, but beyond the tech, what really drives me is solving real problems — especially in everyday contexts where simple, well-built solutions can make a big difference.
+                            <br /><br />
+                            These days, I’m focused on creating scalable, meaningful products and constantly growing — not just as a developer, but as someone building things that actually matter.
                             </p>
                         </div>
                     </div>
@@ -70,11 +73,11 @@ const About = () => {
                     <div className="space-y-6">
                         <h2 className="text-text-primary font-bold text-3xl tracking-tight font-Gabarito">Awards & Certifications</h2>
                         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                            {[1, 2, 3].map((_, i) => (
-                                <div key={i} className="p-6 rounded-2xl bg-secondary border border-border-color hover:border-accent/50 transition-colors group">
-                                    <h3 className="text-text-primary font-bold text-lg leading-tight group-hover:text-accent transition-colors font-Gabarito">AWS Certified Solutions Architect</h3>
+                            {[1].map((_, i) => (
+                                <a href="https://www.freecodecamp.org/certification/erda/javascript-algorithms-and-data-structures" key={i} className="p-6 rounded-2xl bg-secondary border border-border-color hover:border-accent/50 transition-colors group">
+                                    <h3 className="text-text-primary font-bold text-lg leading-tight group-hover:text-accent transition-colors font-Gabarito">JavaScript Algorithms and Data Structures</h3>
                                     <p className="text-accent font-medium mt-2 font-Gabarito">2022</p>
-                                </div>
+                                </a>
                             ))}
                         </div>
                     </div>

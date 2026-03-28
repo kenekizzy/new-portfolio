@@ -1,39 +1,97 @@
 import { useState } from 'react'
 import chevronUp from '../assets/svg/chevron-up.svg'
 import projectIcon from '../assets/svg/file-text.svg'
-import projectOne from '../assets/image/project-1.png'
-import projectTwo from '../assets/image/project-2.png'
-import projectThree from '../assets/image/project-3.png'
+import nairaCompare from '../assets/image/nairacompare.png'
+import betCompare from '../assets/image/betcompare.png'
+import estateManagement from '../assets/image/estate-management.png'
+import providersPortal from '../assets/image/providers-portal.png'
+import resure from '../assets/image/resure.png'
+import rentEasy from '../assets/image/rent-eazy.png'
+import ajoLoop from '../assets/image/ajo-loop.png'
+import careGiver from '../assets/image/care-giver.png'
 
 const Projects = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [filter, setFilter] = useState('All');
 
-    const categories = ['All', 'React', 'Node.js', 'Angular', 'Next js', 'C# and .Net', 'React Native', 'Databases'];
+    const categories = ['All', 'React', 'Node.js', 'Angular', 'Vue.JS', 'Next js', 'C# and .Net', 'Nest JS', 'Databases'];
 
     const projects = [
         {
-            title: "Nebula Connect",
-            description: "NebulaConnect is not just an app; it is a virtual space where communities thrive. With features like real-time messaging, event planning, and customizable profiles",
-            tags: ["React", "Node", "Angular", "Nuxt"],
-            image: projectOne,
-            reverse: false
+            title: "NairaCompare",
+            description: "NairaCompare is a comprehensive financial comparison platform designed to empower users with real-time insights into the Nigerian financial market. It bridges the gap between traditional banking and modern digital finance, providing a seamless experience for users to compare exchange rates, monitor market trends, and make informed financial decisions.",
+            tags: ["React", "Angular", "C# and .Net", "Databases"],
+            image: nairaCompare,
+            reverse: false,
+            link: "https://nairacompare.ng",
+            inProgress: false
         },
         {
-            title: "Galaxy Stream",
-            description: "A high-performance streaming platform built for the next generation of content creators and viewers alike.",
-            tags: ["React", "Node", "Next js"],
-            image: projectTwo,
-            reverse: true
+            title: "Providers Portal",
+            description: "Providers Portal is a comprehensive platform for managing and tracking providers information and providing them with access to the NairaCompare Platform to update their information.",
+            tags: ["Next js", "C# and .Net", "Databases"],
+            image: providersPortal,
+            reverse: true,
+            link: "https://providers.nairacompare.ng/",
+            inProgress: false
         },
         {
-            title: "Eco Tracker",
-            description: "Monitor and reduce your carbon footprint with real-time analytics and personalized suggestions for a greener lifestyle.",
-            tags: ["React Native", "Databases"],
-            image: projectThree,
-            reverse: false
-        }
+            title: "BetCompare",
+            description: "BetCompare is a comprehensive betting odds comparison platform designed to empower users with real-time insights into the betting market. It bridges the gap between traditional betting and modern digital finance, providing a seamless experience for users to compare odds, monitor market trends, and make informed betting decisions.",
+            tags: ["React", "C# and .Net", "Databases"],
+            image: betCompare,
+            reverse: false,
+            link: "https://betcompare.ng",
+            inProgress: false
+        },
+        {
+            title: "Estate Management",
+            description: "An estate management platform designed to streamline property management operations for landlords, property managers, and real estate investors.",
+            tags: ["React", "Node.js", "Databases"],
+            image: estateManagement,
+            reverse: true,
+            link: "",
+            inProgress: true
+        },
+        {
+            title: "Resure",
+            description: "An admin dashboard set up to monitor the activities of users on the YoaInsurance platform.",
+            tags: ["Vue.JS", "C# and .Net", "Databases"],
+            image: resure,
+            reverse: false,
+            link: "https://resure.ng",
+            inProgress: false
+        },
+        {
+            title: "Rent Easy",
+            description: "A rent management platform designed to streamline rent payment and management operations for landlords, property managers, and real estate investors.",
+            tags: ["Next js", "Nest JS", "Databases"],
+            image: rentEasy,
+            reverse: true,
+            link: "https://rent-eazy.netlify.app/",
+            inProgress: true
+        },
+        {
+            title: "AjoLoop",
+            description: "AjoLoop is a modern, user-friendly platform designed to revolutionize the way individuals and groups save money. Built with a focus on security, transparency, and ease of use, AjoLoop transforms the traditional Nigerian 'Ajo' (or 'Adashe') system into a seamless digital experience.",
+            tags: ["Next js", "Nest JS", "Databases"],
+            image: ajoLoop,
+            reverse: false,
+            link: "",
+            inProgress: true
+        },
+        {
+            title: "CareGiver",
+            description: "A platform for health workers to connect with patients and provide care.",
+            tags: ["Next js", "Nest JS", "Databases"],
+            image: careGiver,
+            reverse: true,
+            link: "",
+            inProgress: true
+        },
     ];
+
+    const filteredProjects = filter === 'All' ? projects : projects.filter(project => project.tags.includes(filter));
 
     return (
         <section className="bg-primary transition-colors">
@@ -51,7 +109,7 @@ const Projects = () => {
             </button>
 
             {/* Accordion Content */}
-            <div className={`transition-all duration-300 ease-in-out ${isOpen ? 'max-h-[3000px] opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}>
+            <div className={`transition-all duration-300 ease-in-out ${isOpen ? 'max-h-[5000px] opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}>
                 <div className="bg-accent h-12 flex items-center overflow-hidden">
                     <div className="animate-slide flex whitespace-nowrap gap-16 text-white font-bold text-sm tracking-widest px-4">
                         {[...Array(10)].map((_, i) => (
@@ -88,7 +146,7 @@ const Projects = () => {
                     </div>
 
                     <div className='grid gap-8'>
-                        {projects.map((project, idx) => (
+                        {filteredProjects.map((project, idx) => (
                             <div
                                 key={idx}
                                 className={`flex flex-col-reverse ${project.reverse ? 'md:flex-row-reverse' : 'md:flex-row'} gap-8 items-center bg-secondary p-2 md:p-8 rounded-3xl border border-border-color hover:border-accent/30 transition-all group`}
@@ -101,7 +159,14 @@ const Projects = () => {
                                     />
                                 </div>
                                 <div className='w-full md:w-1/2 flex flex-col gap-6 bg-primary p-8 rounded-2xl shadow-sm border border-border-color'>
-                                    <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors font-Gabarito'>{project.title}</h3>
+                                    <div className="flex items-center justify-between gap-4 flex-wrap">
+                                        <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors font-Gabarito'>{project.title}</h3>
+                                        {project.inProgress && (
+                                            <span className='bg-amber-500/10 rounded-full px-4 py-1.5 text-sm font-bold text-amber-500 border border-amber-500/20 whitespace-nowrap shadow-sm'>
+                                                🚀 Coming Soon
+                                            </span>
+                                        )}
+                                    </div>
                                     <p className='text-lg text-text-secondary leading-relaxed font-Gabarito'>{project.description}</p>
                                     <div className='flex flex-wrap gap-2'>
                                         {project.tags.map(tag => (
@@ -110,15 +175,19 @@ const Projects = () => {
                                             </span>
                                         ))}
                                     </div>
-                                    <a
-                                        href="#"
-                                        className='text-accent font-bold text-lg flex items-center gap-2 hover:gap-4 transition-all no-underline mt-2'
-                                    >
-                                        View Project
-                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5">
-                                            <path d="M5 12h14M12 5l7 7-7 7" />
-                                        </svg>
-                                    </a>
+                                    {project.link && (
+                                        <a
+                                            href={project.link || "#"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className='text-accent font-bold text-lg inline-flex w-fit items-center gap-2 hover:gap-4 transition-all no-underline mt-2'
+                                        >
+                                            View Project
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5">
+                                                <path d="M5 12h14M12 5l7 7-7 7" />
+                                            </svg>
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                         ))}
