@@ -32,13 +32,13 @@ const Hero = () => {
                     </p>
                 </div>
                 <div className="flex flex-col md:flex-row flex-wrap gap-4 mt-4">
-                    <a href={resume} download="Kene_Nduka_Resume.pdf" className="bg-accent text-white  px-8 py-3 rounded-xl font-semibold font-Gabarito flex justify-center items-center gap-3 hover:opacity-90 shadow-lg shadow-accent/20 transition-all active:scale-95">
+                    <a href={resume} download="Kene_Nduka_Resume.pdf" className="bg-accent text-white  px-8 py-3 rounded-xl font-semibold font-Gabarito font-Gabarito flex justify-center items-center gap-3 hover:opacity-90 shadow-lg shadow-accent/20 transition-all active:scale-95">
                         <img src={downloadIcon} alt="" className="w-5 h-5 invert brightness-0" />
                         Download Resume
                     </a>
                     <button
                         onClick={handleCopyEmail}
-                        className="bg-transparent text-text-primary border-2 border-border-color px-8 py-3 rounded-xl font-semibold font-Gabarito flex justify-center items-center gap-3 hover:bg-secondary transition-all active:scale-95"
+                        className="bg-transparent text-text-primary border-2 border-border-color px-8 py-3 rounded-xl font-semibold font-Gabarito font-Gabarito flex justify-center items-center gap-3 hover:bg-secondary transition-all active:scale-95"
                     >
                         <img src={copyIcon} alt="" className="w-5 h-5 dark:invert" />
                         {copied ? "Copied!" : "Copy Email"}

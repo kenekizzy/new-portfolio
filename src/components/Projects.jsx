@@ -160,14 +160,14 @@ const Projects = () => {
                                 </div>
                                 <div className='w-full md:w-1/2 flex flex-col gap-6 bg-primary p-8 rounded-2xl shadow-sm border border-border-color'>
                                     <div className="flex items-center justify-between gap-4 flex-wrap">
-                                        <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors font-Gabarito'>{project.title}</h3>
+                                        <h3 className='font-bold text-3xl text-text-primary group-hover:text-accent transition-colors font-Gabarito font-Gabarito'>{project.title}</h3>
                                         {project.inProgress && (
                                             <span className='bg-amber-500/10 rounded-full px-4 py-1.5 text-sm font-bold text-amber-500 border border-amber-500/20 whitespace-nowrap shadow-sm'>
                                                 🚀 Coming Soon
                                             </span>
                                         )}
                                     </div>
-                                    <p className='text-lg text-text-secondary leading-relaxed font-Gabarito'>{project.description}</p>
+                                    <p className='text-lg text-text-secondary leading-relaxed font-Gabarito font-Gabarito'>{project.description}</p>
                                     <div className='flex flex-wrap gap-2'>
                                         {project.tags.map(tag => (
                                             <span key={tag} className='bg-secondary font rounded-lg px-3 py-1 text-sm font-bold text-accent border border-accent/10'>

@@ -7,6 +7,7 @@ import memojiIcon from "../assets/svg/memoji.svg"
 
 const About = () => {
     const [isOpen, setIsOpen] = useState(false);
+    const [isOpen, setIsOpen] = useState(false);
 
     return (
         <section className="bg-primary transition-colors">
@@ -37,8 +38,9 @@ const About = () => {
                 </div>
 
                 <div className="py-4 md:py-8 px-0 md:px-8 space-y-6 md:space-y-12">
+                <div className="py-4 md:py-8 px-0 md:px-8 space-y-6 md:space-y-12">
                     <div className="flex flex-col md:flex-row justify-between items-center gap-8 md:gap-16">
-                        <div className="w-full md:w-[400px] h-[250px] rounded-2xl bg-accent/50 overflow-hidden flex items-center justify-center border border-accent/10 group">
+                        <div className="w-full md:w-[400px] h-[250px] rounded-2xl bg-accent/500 overflow-hidden flex items-center justify-center border border-accent/10 group">
                             <img src={aboutIcon} alt="" className="w-48 group-hover:scale-110 transition-transform duration-500" />
                         </div>
                         <div className="flex-1">
@@ -59,7 +61,7 @@ const About = () => {
                     <div className="grid md:grid-cols-2 gap-12 items-center">
                         <div className="space-y-4">
                             <h2 className="text-text-primary font-bold text-3xl tracking-tight">Approach</h2>
-                            <p className="text-lg text-text-secondary font-Gabarito leading-relaxed">
+                            <p className="text-lg text-text-secondary font-Gabarito font-Gabarito leading-relaxed">
                                 I believe in crafting solutions that not only meet functional requirements but also provide an exceptional user experience.
                                 Collaborative by nature, I enjoy working with cross-functional teams to turn ideas into reality.
                                 I stay abreast of emerging technologies to ensure that the solutions I build are <span className="text-text-primary font-medium">forward-looking and scalable</span>.
@@ -71,7 +73,7 @@ const About = () => {
                     </div>
 
                     <div className="space-y-6">
-                        <h2 className="text-text-primary font-bold text-3xl tracking-tight font-Gabarito">Awards & Certifications</h2>
+                        <h2 className="text-text-primary font-bold text-3xl tracking-tight font-Gabarito font-Gabarito">Awards & Certifications</h2>
                         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                             {[1].map((_, i) => (
                                 <a href="https://www.freecodecamp.org/certification/erda/javascript-algorithms-and-data-structures" key={i} className="p-6 rounded-2xl bg-secondary border border-border-color hover:border-accent/50 transition-colors group">
