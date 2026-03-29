@@ -7,7 +7,6 @@ import memojiIcon from "../assets/svg/memoji.svg"
 
 const About = () => {
     const [isOpen, setIsOpen] = useState(false);
-    const [isOpen, setIsOpen] = useState(false);
 
     return (
         <section className="bg-primary transition-colors">
@@ -37,7 +36,6 @@ const About = () => {
                     </div>
                 </div>
 
-                <div className="py-4 md:py-8 px-0 md:px-8 space-y-6 md:space-y-12">
                 <div className="py-4 md:py-8 px-0 md:px-8 space-y-6 md:space-y-12">
                     <div className="flex flex-col md:flex-row justify-between items-center gap-8 md:gap-16">
                         <div className="w-full md:w-[400px] h-[250px] rounded-2xl bg-accent/500 overflow-hidden flex items-center justify-center border border-accent/10 group">
